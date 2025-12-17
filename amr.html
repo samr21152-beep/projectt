@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Technology World</title>
+    <script>
+    document.write(new Date().toDateString());
+   
+function logout() {
+    alert("You have logged out");
+    window.location.href = "index.html"; // غيرها حسب الصفحة اللي عايز تروحها
+}
+
+</script>
+<style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        /* العنوان الرئيسي */
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 40px;
+            color: #0d2a56;
+        }
+
+        /* شريط الروابط */
+        nav {
+            text-align: center;
+            margin-top: 15px;
+            padding: 15px 0;
+            
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 20px;
+            color: #0d2a56;
+        }
+         nav a:hover {
+            text-decoration: underline;
+         }
+
+        /* العنوان الترحيبي */
+        h2 {
+            text-align: center;
+            font-size: 48px;
+            margin-top: 70px;
+            color: #163f7b;
+        }
+
+        /* النص */
+        p {
+            text-align: center;
+            font-size: 22px;
+            width: 70%;
+            margin: auto;
+            color: #1d2d50;
+        }
+
+       .css{
+       height: 100px;
+       width: 100px;
+       background:rgb(0, 0, 0) ;
+       animation-name: amr;
+       animation-duration:4s ; /*  في التحرك animation الوقت الي هياخده   */
+       animation-delay:1s ; /*  للصفحه relod من بعد ما اعمل  animation  الوقت الي هيتاخر فيه ال   */
+       animation-iteration-count: infinite; /* يلف كام لفه*/
+        }
+       .css:hover{
+        animation-play-state: paused; /* animation لما الماوس يقف علي ال  animation بيوقف حركه ال */
+
+        }
+
+       @keyframes amr{
+
+       0%{
+       background: rgb(0, 0, 0);
+       width: 0;
+       }
+
+       50%{
+      background: green;
+      }
+
+      100%{
+      background: blue;
+      width: 100%;
+      }}
+
+
+
+    .ccc{
+    height: 100px;
+    width: 100px;
+    background:rgb(0, 0, 0) ;
+    animation-name: amr;
+    animation-duration:4s ; /*  في التحرك animation الوقت الي هياخده   */
+    animation-delay:1s ; /*  للصفحه relod من بعد ما اعمل  animation  الوقت الي هيتاخر فيه ال   */
+    animation-iteration-count: infinite; /* يلف كام لفه*/
+    }
+    .ccc:hover{
+    animation-play-state: paused; /* animation لما الماوس يقف علي ال  animation بيوقف حركه ال */
+    }
+    @keyframes amr{
+
+   0%{
+   background: rgb(0, 0, 0);
+   width: 0;
+   }
+
+  50%{
+    background: rgb(0, 119, 255);
+   }
+
+   100%{
+   background: blue;
+   width: 100%;
+  }}
+  .logout {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.logout:hover {
+    background-color: #e74c3c;
+}
+
+    </style>
+
+
+</head>
+<body>
+    <button class="logout" onclick="logout()">Log out</button>
+<div class="css"></div>
+<h1 >Technology World</h1>
+
+    <nav>
+    <a href="amr.html">Home</a> |
+    <a href="ai.html">Artificial Intelligence</a> |
+    <a href="smartphones.html">Smartphones</a> |
+    <a href="laptops.html">Laptops</a>
+    </nav>
+
+    <hr>
+    <br><br>
+
+    <h2 >Welcome to Technology World</h2>
+
+    <p>
+        This website talks about modern technology and latest innovations.
+    </p>
+    <br>
+    <br> 
+    <br>
+    <br>
+    <br> 
+    <br>
+<div class="ccc"></div>
+</body>
+</html>
